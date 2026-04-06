@@ -1,0 +1,11 @@
+{
+  "id": "FixModdedProfileSync",
+  "name": "FixModdedProfileSync",
+  "author": "Hypersycos",
+  "description": "Fixes bug where modded profiles aren't synced by steam cloud'",
+  "version": "v1.0.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
